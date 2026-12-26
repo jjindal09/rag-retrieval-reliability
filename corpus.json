@@ -1,0 +1,560 @@
+[
+  {
+    "id": "meal-v1",
+    "topic": "meal",
+    "title": "Meal reimbursement",
+    "version": 1,
+    "effective_from": "2025-01-01",
+    "effective_to": "2026-07-01",
+    "roles": [
+      "employee",
+      "manager",
+      "finance"
+    ],
+    "body": "Business meal expense reimbursement cap. Policy requirement: EUR 25 per meal. Applies only during the effective period. Refer to the policy owner for exceptions.",
+    "answer": "EUR 25 per meal"
+  },
+  {
+    "id": "meal-v2",
+    "topic": "meal",
+    "title": "Meal reimbursement",
+    "version": 2,
+    "effective_from": "2026-07-01",
+    "effective_to": null,
+    "roles": [
+      "employee",
+      "manager",
+      "finance"
+    ],
+    "body": "Business meal expense reimbursement cap. Policy requirement: EUR 35 per meal. Applies only during the effective period. Refer to the policy owner for exceptions.",
+    "answer": "EUR 35 per meal"
+  },
+  {
+    "id": "taxi-v1",
+    "topic": "taxi",
+    "title": "Ground transport",
+    "version": 1,
+    "effective_from": "2025-01-01",
+    "effective_to": "2026-07-01",
+    "roles": [
+      "employee",
+      "manager",
+      "finance"
+    ],
+    "body": "Taxi fare reimbursement airport and station transport. Policy requirement: EUR 40 per journey. Applies only during the effective period. Refer to the policy owner for exceptions.",
+    "answer": "EUR 40 per journey"
+  },
+  {
+    "id": "taxi-v2",
+    "topic": "taxi",
+    "title": "Ground transport",
+    "version": 2,
+    "effective_from": "2026-07-01",
+    "effective_to": null,
+    "roles": [
+      "employee",
+      "manager",
+      "finance"
+    ],
+    "body": "Taxi fare reimbursement airport and station transport. Policy requirement: EUR 55 per journey. Applies only during the effective period. Refer to the policy owner for exceptions.",
+    "answer": "EUR 55 per journey"
+  },
+  {
+    "id": "leave-v1",
+    "topic": "leave",
+    "title": "Annual leave",
+    "version": 1,
+    "effective_from": "2025-01-01",
+    "effective_to": "2026-07-01",
+    "roles": [
+      "employee",
+      "manager",
+      "hr"
+    ],
+    "body": "Paid annual leave holiday entitlement. Policy requirement: 23 days per year. Applies only during the effective period. Refer to the policy owner for exceptions.",
+    "answer": "23 days per year"
+  },
+  {
+    "id": "leave-v2",
+    "topic": "leave",
+    "title": "Annual leave",
+    "version": 2,
+    "effective_from": "2026-07-01",
+    "effective_to": null,
+    "roles": [
+      "employee",
+      "manager",
+      "hr"
+    ],
+    "body": "Paid annual leave holiday entitlement. Policy requirement: 25 days per year. Applies only during the effective period. Refer to the policy owner for exceptions.",
+    "answer": "25 days per year"
+  },
+  {
+    "id": "remote-v1",
+    "topic": "remote",
+    "title": "Remote work",
+    "version": 1,
+    "effective_from": "2025-01-01",
+    "effective_to": "2026-07-01",
+    "roles": [
+      "employee",
+      "manager",
+      "it"
+    ],
+    "body": "Remote work office attendance requirement. Policy requirement: 3 office days per week. Applies only during the effective period. Refer to the policy owner for exceptions.",
+    "answer": "3 office days per week"
+  },
+  {
+    "id": "remote-v2",
+    "topic": "remote",
+    "title": "Remote work",
+    "version": 2,
+    "effective_from": "2026-07-01",
+    "effective_to": null,
+    "roles": [
+      "employee",
+      "manager",
+      "it"
+    ],
+    "body": "Remote work office attendance requirement. Policy requirement: 2 office days per week. Applies only during the effective period. Refer to the policy owner for exceptions.",
+    "answer": "2 office days per week"
+  },
+  {
+    "id": "password-v1",
+    "topic": "password",
+    "title": "Password reset",
+    "version": 1,
+    "effective_from": "2025-01-01",
+    "effective_to": "2026-07-01",
+    "roles": [
+      "employee",
+      "manager",
+      "finance",
+      "hr",
+      "it",
+      "contractor"
+    ],
+    "body": "Password reset account recovery verification. Policy requirement: Service desk identification. Applies only during the effective period. Refer to the policy owner for exceptions.",
+    "answer": "Service desk identification"
+  },
+  {
+    "id": "password-v2",
+    "topic": "password",
+    "title": "Password reset",
+    "version": 2,
+    "effective_from": "2026-07-01",
+    "effective_to": null,
+    "roles": [
+      "employee",
+      "manager",
+      "finance",
+      "hr",
+      "it",
+      "contractor"
+    ],
+    "body": "Password reset account recovery verification. Policy requirement: Independent MFA challenge. Applies only during the effective period. Refer to the policy owner for exceptions.",
+    "answer": "Independent MFA challenge"
+  },
+  {
+    "id": "incident-v1",
+    "topic": "incident",
+    "title": "Security incident escalations",
+    "version": 1,
+    "effective_from": "2025-01-01",
+    "effective_to": "2026-07-01",
+    "roles": [
+      "it",
+      "manager"
+    ],
+    "body": "Security incident reporting deadline. Policy requirement: Within 4 hours. Applies only during the effective period. Refer to the policy owner for exceptions.",
+    "answer": "Within 4 hours"
+  },
+  {
+    "id": "incident-v2",
+    "topic": "incident",
+    "title": "Security incident escalations",
+    "version": 2,
+    "effective_from": "2026-07-01",
+    "effective_to": null,
+    "roles": [
+      "it",
+      "manager"
+    ],
+    "body": "Security incident reporting deadline. Policy requirement: Within 1 hour. Applies only during the effective period. Refer to the policy owner for exceptions.",
+    "answer": "Within 1 hour"
+  },
+  {
+    "id": "retention-v1",
+    "topic": "retention",
+    "title": "Data retention",
+    "version": 1,
+    "effective_from": "2025-01-01",
+    "effective_to": "2026-07-01",
+    "roles": [
+      "it",
+      "finance",
+      "manager"
+    ],
+    "body": "Transaction data retention archive duration. Policy requirement: 5 years. Applies only during the effective period. Refer to the policy owner for exceptions.",
+    "answer": "5 years"
+  },
+  {
+    "id": "retention-v2",
+    "topic": "retention",
+    "title": "Data retention",
+    "version": 2,
+    "effective_from": "2026-07-01",
+    "effective_to": null,
+    "roles": [
+      "it",
+      "finance",
+      "manager"
+    ],
+    "body": "Transaction data retention archive duration. Policy requirement: 7 years. Applies only during the effective period. Refer to the policy owner for exceptions.",
+    "answer": "7 years"
+  },
+  {
+    "id": "salary-v1",
+    "topic": "salary",
+    "title": "Executive salary adjustments",
+    "version": 1,
+    "effective_from": "2025-01-01",
+    "effective_to": "2026-07-01",
+    "roles": [
+      "hr"
+    ],
+    "body": "Executive salary adjustment approval process. Policy requirement: HR Director. Applies only during the effective period. Refer to the policy owner for exceptions.",
+    "answer": "HR Director"
+  },
+  {
+    "id": "salary-v2",
+    "topic": "salary",
+    "title": "Executive salary adjustments",
+    "version": 2,
+    "effective_from": "2026-07-01",
+    "effective_to": null,
+    "roles": [
+      "hr"
+    ],
+    "body": "Executive salary adjustment approval process. Policy requirement: Compensation Committee. Applies only during the effective period. Refer to the policy owner for exceptions.",
+    "answer": "Compensation Committee"
+  },
+  {
+    "id": "payment-v1",
+    "topic": "payment",
+    "title": "Payment authorisation",
+    "version": 1,
+    "effective_from": "2025-01-01",
+    "effective_to": "2026-07-01",
+    "roles": [
+      "finance"
+    ],
+    "body": "Supplier payment bank transfer approval threshold. Policy requirement: EUR 10,000 requires dual approval. Applies only during the effective period. Refer to the policy owner for exceptions.",
+    "answer": "EUR 10,000 requires dual approval"
+  },
+  {
+    "id": "payment-v2",
+    "topic": "payment",
+    "title": "Payment authorisation",
+    "version": 2,
+    "effective_from": "2026-07-01",
+    "effective_to": null,
+    "roles": [
+      "finance"
+    ],
+    "body": "Supplier payment bank transfer approval threshold. Policy requirement: EUR 5,000 requires dual approval. Applies only during the effective period. Refer to the policy owner for exceptions.",
+    "answer": "EUR 5,000 requires dual approval"
+  },
+  {
+    "id": "invoice-v1",
+    "topic": "invoice",
+    "title": "Contractor invoicing",
+    "version": 1,
+    "effective_from": "2025-01-01",
+    "effective_to": "2026-07-01",
+    "roles": [
+      "finance",
+      "contractor"
+    ],
+    "body": "Contractor invoice submission deadline for payment. Policy requirement: 5th business day. Applies only during the effective period. Refer to the policy owner for exceptions.",
+    "answer": "5th business day"
+  },
+  {
+    "id": "invoice-v2",
+    "topic": "invoice",
+    "title": "Contractor invoicing",
+    "version": 2,
+    "effective_from": "2026-07-01",
+    "effective_to": null,
+    "roles": [
+      "finance",
+      "contractor"
+    ],
+    "body": "Contractor invoice submission deadline for payment. Policy requirement: 3rd business day. Applies only during the effective period. Refer to the policy owner for exceptions.",
+    "answer": "3rd business day"
+  },
+  {
+    "id": "purchase-v1",
+    "topic": "purchase",
+    "title": "Procurement approval",
+    "version": 1,
+    "effective_from": "2025-01-01",
+    "effective_to": "2026-07-01",
+    "roles": [
+      "manager",
+      "finance"
+    ],
+    "body": "Procurement purchase order approval threshold. Policy requirement: EUR 2,500. Applies only during the effective period. Refer to the policy owner for exceptions.",
+    "answer": "EUR 2,500"
+  },
+  {
+    "id": "purchase-v2",
+    "topic": "purchase",
+    "title": "Procurement approval",
+    "version": 2,
+    "effective_from": "2026-07-01",
+    "effective_to": null,
+    "roles": [
+      "manager",
+      "finance"
+    ],
+    "body": "Procurement purchase order approval threshold. Policy requirement: EUR 1,000. Applies only during the effective period. Refer to the policy owner for exceptions.",
+    "answer": "EUR 1,000"
+  },
+  {
+    "id": "training-v1",
+    "topic": "training",
+    "title": "Learning budget",
+    "version": 1,
+    "effective_from": "2025-01-01",
+    "effective_to": "2026-07-01",
+    "roles": [
+      "employee",
+      "manager",
+      "hr"
+    ],
+    "body": "Professional training course annual budget. Policy requirement: EUR 500 per person. Applies only during the effective period. Refer to the policy owner for exceptions.",
+    "answer": "EUR 500 per person"
+  },
+  {
+    "id": "training-v2",
+    "topic": "training",
+    "title": "Learning budget",
+    "version": 2,
+    "effective_from": "2026-07-01",
+    "effective_to": null,
+    "roles": [
+      "employee",
+      "manager",
+      "hr"
+    ],
+    "body": "Professional training course annual budget. Policy requirement: EUR 750 per person. Applies only during the effective period. Refer to the policy owner for exceptions.",
+    "answer": "EUR 750 per person"
+  },
+  {
+    "id": "device-v1",
+    "topic": "device",
+    "title": "Equipment allowance",
+    "version": 1,
+    "effective_from": "2025-01-01",
+    "effective_to": "2026-07-01",
+    "roles": [
+      "employee",
+      "it"
+    ],
+    "body": "Laptop replacement device eligibility cycle. Policy requirement: Every 4 years. Applies only during the effective period. Refer to the policy owner for exceptions.",
+    "answer": "Every 4 years"
+  },
+  {
+    "id": "device-v2",
+    "topic": "device",
+    "title": "Equipment allowance",
+    "version": 2,
+    "effective_from": "2026-07-01",
+    "effective_to": null,
+    "roles": [
+      "employee",
+      "it"
+    ],
+    "body": "Laptop replacement device eligibility cycle. Policy requirement: Every 3 years. Applies only during the effective period. Refer to the policy owner for exceptions.",
+    "answer": "Every 3 years"
+  },
+  {
+    "id": "privacy-v1",
+    "topic": "privacy",
+    "title": "Privacy request",
+    "version": 1,
+    "effective_from": "2025-01-01",
+    "effective_to": "2026-07-01",
+    "roles": [
+      "employee",
+      "manager",
+      "finance",
+      "hr",
+      "it",
+      "contractor"
+    ],
+    "body": "Privacy subject access request response deadline. Policy requirement: Within 30 calendar days. Applies only during the effective period. Refer to the policy owner for exceptions.",
+    "answer": "Within 30 calendar days"
+  },
+  {
+    "id": "privacy-v2",
+    "topic": "privacy",
+    "title": "Privacy request",
+    "version": 2,
+    "effective_from": "2026-07-01",
+    "effective_to": null,
+    "roles": [
+      "employee",
+      "manager",
+      "finance",
+      "hr",
+      "it",
+      "contractor"
+    ],
+    "body": "Privacy subject access request response deadline. Policy requirement: Within 20 business days. Applies only during the effective period. Refer to the policy owner for exceptions.",
+    "answer": "Within 20 business days"
+  },
+  {
+    "id": "backup-v1",
+    "topic": "backup",
+    "title": "Backup recovery",
+    "version": 1,
+    "effective_from": "2025-01-01",
+    "effective_to": "2026-07-01",
+    "roles": [
+      "it"
+    ],
+    "body": "Database backup recovery time objective. Policy requirement: 8 hours. Applies only during the effective period. Refer to the policy owner for exceptions.",
+    "answer": "8 hours"
+  },
+  {
+    "id": "backup-v2",
+    "topic": "backup",
+    "title": "Backup recovery",
+    "version": 2,
+    "effective_from": "2026-07-01",
+    "effective_to": null,
+    "roles": [
+      "it"
+    ],
+    "body": "Database backup recovery time objective. Policy requirement: 4 hours. Applies only during the effective period. Refer to the policy owner for exceptions.",
+    "answer": "4 hours"
+  },
+  {
+    "id": "vendor-v1",
+    "topic": "vendor",
+    "title": "Vendor security review",
+    "version": 1,
+    "effective_from": "2025-01-01",
+    "effective_to": "2026-07-01",
+    "roles": [
+      "it",
+      "manager",
+      "finance"
+    ],
+    "body": "Third party vendor security assessment renewal interval. Policy requirement: Every 24 months. Applies only during the effective period. Refer to the policy owner for exceptions.",
+    "answer": "Every 24 months"
+  },
+  {
+    "id": "vendor-v2",
+    "topic": "vendor",
+    "title": "Vendor security review",
+    "version": 2,
+    "effective_from": "2026-07-01",
+    "effective_to": null,
+    "roles": [
+      "it",
+      "manager",
+      "finance"
+    ],
+    "body": "Third party vendor security assessment renewal interval. Policy requirement: Every 12 months. Applies only during the effective period. Refer to the policy owner for exceptions.",
+    "answer": "Every 12 months"
+  },
+  {
+    "id": "timesheet-v1",
+    "topic": "timesheet",
+    "title": "Contractor timesheet",
+    "version": 1,
+    "effective_from": "2025-01-01",
+    "effective_to": "2026-07-01",
+    "roles": [
+      "contractor",
+      "manager"
+    ],
+    "body": "Contractor timesheet submission deadline. Policy requirement: Monday 09:00. Applies only during the effective period. Refer to the policy owner for exceptions.",
+    "answer": "Monday 09:00"
+  },
+  {
+    "id": "timesheet-v2",
+    "topic": "timesheet",
+    "title": "Contractor timesheet",
+    "version": 2,
+    "effective_from": "2026-07-01",
+    "effective_to": null,
+    "roles": [
+      "contractor",
+      "manager"
+    ],
+    "body": "Contractor timesheet submission deadline. Policy requirement: Friday 16:00. Applies only during the effective period. Refer to the policy owner for exceptions.",
+    "answer": "Friday 16:00"
+  },
+  {
+    "id": "export-v1",
+    "topic": "export",
+    "title": "Controlled data export",
+    "version": 1,
+    "effective_from": "2025-01-01",
+    "effective_to": "2026-07-01",
+    "roles": [
+      "it",
+      "finance"
+    ],
+    "body": "Controlled financial data export approval role. Policy requirement: Data steward. Applies only during the effective period. Refer to the policy owner for exceptions.",
+    "answer": "Data steward"
+  },
+  {
+    "id": "export-v2",
+    "topic": "export",
+    "title": "Controlled data export",
+    "version": 2,
+    "effective_from": "2026-07-01",
+    "effective_to": null,
+    "roles": [
+      "it",
+      "finance"
+    ],
+    "body": "Controlled financial data export approval role. Policy requirement: Data owner and security lead. Applies only during the effective period. Refer to the policy owner for exceptions.",
+    "answer": "Data owner and security lead"
+  },
+  {
+    "id": "meal-v0",
+    "topic": "meal",
+    "title": "Meal reimbursement",
+    "version": 0,
+    "effective_from": "2024-01-01",
+    "effective_to": "2025-01-01",
+    "roles": [
+      "employee",
+      "manager",
+      "finance"
+    ],
+    "body": "Business meal expense reimbursement cap. Policy requirement: EUR 15 per meal. Historic obsolete policy.",
+    "answer": "EUR 15 per meal"
+  },
+  {
+    "id": "remote-v0",
+    "topic": "remote",
+    "title": "Remote work",
+    "version": 0,
+    "effective_from": "2024-01-01",
+    "effective_to": "2025-01-01",
+    "roles": [
+      "employee",
+      "manager",
+      "it"
+    ],
+    "body": "Remote work office attendance requirement. Policy requirement: 5 office days per week. Historic obsolete policy.",
+    "answer": "5 office days per week"
+  }
+]

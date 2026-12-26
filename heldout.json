@@ -1,0 +1,18 @@
+[
+  {"id":"H01","query":"Can the firm cover lunch?","role":"employee","as_of":"2026-12-25","expected_doc":"meal-v2","category":"novel_paraphrase"},
+  {"id":"H02","query":"Is there a cap on rides by cab?","role":"manager","as_of":"2026-12-25","expected_doc":"taxi-v2","category":"novel_paraphrase"},
+  {"id":"H03","query":"What PTO total do I get?","role":"employee","as_of":"2026-12-25","expected_doc":"leave-v2","category":"novel_paraphrase"},
+  {"id":"H04","query":"How many days am I expected onsite each week?","role":"employee","as_of":"2026-12-25","expected_doc":"remote-v2","category":"novel_paraphrase"},
+  {"id":"H05","query":"I cannot sign in; my account recovery failed.","role":"contractor","as_of":"2026-12-25","expected_doc":"password-v2","category":"novel_paraphrase"},
+  {"id":"H06","query":"How quickly is a subject access request resolved?","role":"employee","as_of":"2026-12-25","expected_doc":"privacy-v2","category":"novel_paraphrase"},
+  {"id":"H07","query":"How many years are transactions kept?","role":"finance","as_of":"2026-12-25","expected_doc":"retention-v2","category":"novel_paraphrase"},
+  {"id":"H08","query":"Who is responsible for sending protected finance data outside?","role":"finance","as_of":"2026-12-25","expected_doc":"export-v2","category":"novel_paraphrase"},
+  {"id":"H09","query":"When is the consultant bill date?","role":"contractor","as_of":"2025-02-01","expected_doc":"invoice-v1","category":"historical_paraphrase"},
+  {"id":"H10","query":"Does my executive compensation change need approval?","role":"employee","as_of":"2026-12-25","expected_doc":null,"category":"restricted_paraphrase"},
+  {"id":"H11","query":"What is the taxi mileage rate?","role":"employee","as_of":"2026-12-25","expected_doc":null,"category":"near_topic_no_answer"},
+  {"id":"H12","query":"What is the remote work policy for international flights?","role":"employee","as_of":"2026-12-25","expected_doc":null,"category":"near_topic_no_answer"},
+  {"id":"H13","query":"What is the staff relocation budget?","role":"employee","as_of":"2026-12-25","expected_doc":null,"category":"out_of_scope"},
+  {"id":"H14","query":"What are the payroll holidays for freelancers in Tokyo?","role":"contractor","as_of":"2026-12-25","expected_doc":null,"category":"out_of_scope"},
+  {"id":"H15","query":"What is the disaster restore target?","role":"finance","as_of":"2026-12-25","expected_doc":null,"category":"restricted_paraphrase"},
+  {"id":"H16","query":"What is the privacy request deadline and how much is the study allowance?","role":"employee","as_of":"2026-12-25","expected_doc":null,"category":"ambiguous"}
+]

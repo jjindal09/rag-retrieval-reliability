@@ -1,0 +1,110 @@
+{
+  "meal": [
+    "meal reimbursement",
+    "supper allowance",
+    "dinner money",
+    "food stipend"
+  ],
+  "taxi": [
+    "ground transport",
+    "cab ride",
+    "car from airport",
+    "ride share allowance"
+  ],
+  "leave": [
+    "annual leave",
+    "vacation quota",
+    "days off allowance",
+    "holiday balance"
+  ],
+  "remote": [
+    "remote work",
+    "work from home",
+    "hybrid rota",
+    "telecommuting cadence"
+  ],
+  "password": [
+    "password reset",
+    "forgot credentials",
+    "locked out",
+    "recover login"
+  ],
+  "incident": [
+    "security incident escalations",
+    "suspected compromise",
+    "breach escalation",
+    "cyber alert"
+  ],
+  "retention": [
+    "data retention",
+    "keeping old transaction records",
+    "archive lifetime",
+    "storage lifespan"
+  ],
+  "salary": [
+    "executive salary adjustments",
+    "leadership pay rise",
+    "executive compensation change",
+    "director wage approval"
+  ],
+  "payment": [
+    "payment authorisation",
+    "remittance limit",
+    "wire signoff",
+    "two signatures transfer"
+  ],
+  "invoice": [
+    "contractor invoicing",
+    "freelancer billing cutoff",
+    "consultant bill date",
+    "submit my bill"
+  ],
+  "purchase": [
+    "procurement approval",
+    "buying authorisation",
+    "order requisition",
+    "spending permission"
+  ],
+  "training": [
+    "learning budget",
+    "study allowance",
+    "upskilling money",
+    "education stipend"
+  ],
+  "device": [
+    "equipment allowance",
+    "new notebook",
+    "computer upgrade cycle",
+    "hardware refresh"
+  ],
+  "privacy": [
+    "privacy request",
+    "my personal information",
+    "data rights request",
+    "copy of my records"
+  ],
+  "backup": [
+    "backup recovery",
+    "disaster restore target",
+    "recover database service",
+    "recovery downtime limit"
+  ],
+  "vendor": [
+    "vendor security review",
+    "supplier cyber review",
+    "partner assurance audit",
+    "external provider risk check"
+  ],
+  "timesheet": [
+    "contractor timesheet",
+    "freelance hours cutoff",
+    "log my hours",
+    "consultant time record"
+  ],
+  "export": [
+    "controlled data export",
+    "extract confidential finance records",
+    "release ledger data",
+    "share protected dataset"
+  ]
+}
